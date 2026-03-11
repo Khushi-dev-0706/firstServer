@@ -11,12 +11,12 @@ app.get('/file', (req, res) => {
     res.sendFile(path.join(__dirname, 'first.html'));
 });
 app.get('/jFile', (req, res) => {
-    res.sendFile(path.join(__dirname, 'data.json'));
+    res.sendFile(path.join(__dirname, 'empData.json'));
 });
 app.get('/contact', (req, res) => {
     res.json({ name: "John", age: 30 });
 });
-app.post('/add', (req, res) => {
+app.post('/add', (req, res) => {0
     res.send('Form submitted!');
 });
 app.put('/update', (req, res) => {
@@ -25,6 +25,8 @@ app.put('/update', (req, res) => {
 app.delete('/delete', (req, res) => {
     res.send('Data deleted!');
 });
-app.listen(3000, () => {
-    console.log('Server is running on http://localhost:3000');
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+   console.log(`Server is running on port ${PORT}`);
 });

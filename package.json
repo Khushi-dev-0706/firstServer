@@ -1,4 +1,10 @@
 {
+  "name": "firstserver",
+  "version": "1.0.0",
+  "main": "ExpressDemoServer.js",
+  "scripts": {
+    "start": "node ExpressDemoServer.js"
+  },
   "dependencies": {
     "express": "^5.2.1"
   }
